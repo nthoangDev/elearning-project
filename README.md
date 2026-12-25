@@ -7,7 +7,6 @@ Nền tảng học trực tuyến cho phép người dùng **tìm kiếm – ghi
 ---
 
 ## 🔗 Link Demo
-- **Học viên & Giảng viên:** https://elearning-project-tau.vercel.app/courses  
 - **Admin:** https://elearning-project-pzup.onrender.com/admin/login
 
 ---
